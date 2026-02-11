@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: rabbit-ms-order
+
+  data:
+    mongodb:
+      host: localhost
+      port: 27017
+      database: btg
+      username: btg_user
+      password: btg_pass
+      authentication-database: btg
+      auto-index-creation: true
+
+mongobee:
+  enabled: true
+  mongo-uri: mongodb://btg_user:btg_pass@localhost:27017/btg?authSource=btg
+  change-logs-scan-package: desafio.btg.rabbit_ms_order.mongobee.changelog
